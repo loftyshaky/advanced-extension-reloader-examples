@@ -1,0 +1,9 @@
+{
+    "port": 6226,
+    "extension_id": "npgeaoghpdmkifccohignmnmjbjpaohp",
+    "play_notifications": true,
+    "validate_javascript": true,
+    "always_open_popup": true,
+    "manifest_path": true,
+    "always_open_popup_paths": ["popup"]
+}

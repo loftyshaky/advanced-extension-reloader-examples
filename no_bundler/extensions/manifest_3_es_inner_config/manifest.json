@@ -1,0 +1,14 @@
+﻿{
+    "manifest_version": 3,
+    "name": "Manifest 3 Extension Example ES Inner Config",
+    "version": "0.0.1",
+    "background": {
+        "service_worker": "background.js",
+        "type": "module"
+    },
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "options_page": "options.html",
+    "key": "MIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCYxgT/hYj8M4IM3ocJnd7XS6Qif2w8wEJJvUdUf+9pgQlnMApYsvQQ020Cp5fiVhsiahBlKPyvaYDnL97/ZbOFhirYE/scJjv45O3++d6zzCGP0N8iv+8dEemM9DmmYi8cbHlPid8mQU2cTkNwStrpSEm7ZNOB0j4CD6WDAvAP6rFWLXB9KAe/vZeSKkNhgvBJdfCyrsnennCP+q7PBMo4A68KDuTJhbYZqnxrFcWOf3XoXKq9hEy2vSjSASxbblAAUbR/N9JiVxHR8fK4a0uBvdiYX2lWlfEfKfpiAUw8stD8p1SGHF9BzHG/MePqMau/TbgwS3jAv1yvepOvB1/TAgMBAAECggEABlwqtcSGY7wf4Y9GCeVzndI9VAj/+uDPdv2/7B74sD4PTnzBLC4kW6r28nxYULOK+k92Epq2jPWUczYapNaZYalTO/RLqOwCj9BgBBRnlrlHJb3pUYCyC1YakKP+M79fUgybWZoAxePuv4oWjqSJy9psOgvu2OG6yR/Y9m+h34Jc77g/ZpiCOhxxbOVinMCZuUm8plMJirBWQKQY+EpT/U4GInCuE75VTINYg7C4ZQMasLHqAkhfakfPbjUI7cSX3+o5Hc5UVWQPUgBOANXIu1BcKTB7AdGVRHHYxxIrJeX2XhVqQBgE6eh+/8dEgm6BjnNSB1NOudm37gXCRsr6SQKBgQDKmL2hkC3IywjGNenFhXlx9CNzmQi9OC9AfJZ+72k3Pynu/bqwUeTbsiBpTecYZBa/NwsD8J6RU6umnE0ZJty3tF7yHhduAlxGrbld871IVmcwtr7UwL6vHRqScg4h+Pw3FRiDiJueoBBSulcI24tSL9g8mFHjYpdSgnvOLeMd1wKBgQDBCzRnCgLFEytmbLij8RD8i5tOhf1C8OJirv3S0fFvCc0ivsexUMaBn87pgzddB00PyaB3JcACYuwQ9IKlITjVdSFr1X8lwP6S5nQRrKXbyF7ORNbjv/pPnF5r4smT6Tgn3YHWImpbjV3Unf3z00j9bFjBz9W8SuEn8blHIED2ZQKBgB1KVeg80xG7oOofM0wWTweVl2aIEoZg0BwPpyZ08I5HOIXP8yS4wlCtARiYZbfWCJ/ekl4gdJxoL2HoKRFg1/pLPorcpOCHwNWLGkimC5CgxUx6rz5NG4Rvvb68dKSevcAs8Z1aq70UQSfkvt6N9yeLuUSRdQ1d3KjWKpYVdkeDAoGASFxg2jbgbusOm6gpVhqo2WGjZ73F/2+4DHG352yW6Z5s7JdC126F2lUDBHkRKafw9PgJVGAsJzjZcEmXJzrayPjM/FTdAlPjmUEVRQLIcSgckYkwW9K8i1b79cje8ri7OgZIAvKHl6XYBDjs1pbeh1AzvQKhBaGz4Hs1jjnC4BkCgYBUWS084SBO3Pxck7yyA5SFYmhrmM/vqMJ1YyD5fHIdcOFYmp0OsVAlvJ0CzeWbJeD8fdwNvY0cCPDJYeEwnSuJizpzXuiE2ueq5ODzvXU7jTXXoh2gKZxzwPlJkMzAXoZvqKx5wWrdtk+8t4m2iF5j"
+}
