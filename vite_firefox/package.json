@@ -4,7 +4,7 @@
         "start": "vite build"
     },
     "dependencies": {
-        "advanced-extension-reloader-watch-2": "^3.1.1"
+        "advanced-extension-reloader-watch-2": "^3.2.0"
     },
     "devDependencies": {
         "@types/chrome": "^0.2.0",
